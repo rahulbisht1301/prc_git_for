@@ -1,1 +1,1 @@
-print("hello world secmain1")
+print("hello world . this is for pushing code in github")
